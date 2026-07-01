@@ -1,0 +1,4 @@
+crazygl-hero[data-crazygl="clip-type-stagger"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="clip-type-stagger"] .crazygl-cts-h { display: inline-flex; flex-wrap: wrap; justify-content: center; line-height: 1.1; letter-spacing: -0.03em; max-width: 96%; }
+crazygl-hero[data-crazygl="clip-type-stagger"] .crazygl-cts-cell { display: inline-block; overflow: hidden; vertical-align: bottom; }
+crazygl-hero[data-crazygl="clip-type-stagger"] .crazygl-cts-c { display: inline-block; clip-path: inset(0 0 100% 0); transform: translateY(30%); will-change: clip-path, transform; }

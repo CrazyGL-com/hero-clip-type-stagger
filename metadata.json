@@ -1,0 +1,167 @@
+{
+	"name": "Clip Type Stagger",
+	"slug": "clip-type-stagger",
+	"version": 3,
+	"description": "Each character is clipped from below and rises into place on a stagger \u2014 like setting movable type one piece at a time. Plays once on load or loops with a configurable hold.",
+	"dependencies": [],
+	"authorName": "@ybouane",
+	"authorUrl": "https://x.com/ybouane",
+	"tags": [
+		"clip",
+		"stagger",
+		"typography"
+	],
+	"category": "Typography",
+	"featured": false,
+	"dateCreated": 1781222400000,
+	"poster": "/images/heroes/clip-type-stagger.png",
+	"install": {
+		"package": "@crazygl/hero-clip-type-stagger"
+	},
+	"config": {
+		"managedWidth": true,
+		"innerWidth": 1200,
+		"managedHeight": true,
+		"defaultHeight": 720,
+		"styleInheritance": "none",
+		"usesCanvas": false,
+		"usesWebGL": false,
+		"usesThree": false,
+		"pointerTracking": false,
+		"resizeTracking": true,
+		"scrollTracking": false,
+		"supportsImages": false,
+		"supportsTransparency": true,
+		"interactive": false,
+		"supportsFontCustomization": true,
+		"interactivityModes": [
+			"none"
+		],
+		"interactivity": "none"
+	},
+	"customizer": {
+		"sections": [
+			{
+				"label": "Content",
+				"fields": [
+					{
+						"id": "heading",
+						"label": "Heading",
+						"type": "textarea",
+						"default": "set in motion"
+					}
+				]
+			},
+			{
+				"label": "Trigger",
+				"fields": [
+					{
+						"id": "trigger",
+						"label": "Animation trigger",
+						"type": "select",
+						"default": "loop",
+						"options": [
+							{
+								"label": "Loop (replays after hold)",
+								"value": "loop"
+							},
+							{
+								"label": "Load (one-shot entrance)",
+								"value": "load"
+							}
+						]
+					}
+				]
+			},
+			{
+				"label": "Reveal",
+				"fields": [
+					{
+						"id": "perLetterDur",
+						"label": "Per-letter duration (ms)",
+						"type": "slider",
+						"default": 700,
+						"min": 200,
+						"max": 2000,
+						"step": 20,
+						"unit": "ms"
+					},
+					{
+						"id": "stagger",
+						"label": "Stagger (ms)",
+						"type": "slider",
+						"default": 50,
+						"min": 0,
+						"max": 300,
+						"step": 5,
+						"unit": "ms"
+					},
+					{
+						"id": "loopAfter",
+						"label": "Loop hold (s)",
+						"type": "slider",
+						"default": 3.5,
+						"min": 0,
+						"max": 20,
+						"step": 0.5,
+						"unit": "s",
+						"description": "Hold time before the choreography replays. Only used when trigger is Loop."
+					}
+				]
+			},
+			{
+				"label": "Typography",
+				"fields": [
+					{
+						"id": "textColor",
+						"label": "Text colour",
+						"type": "color",
+						"default": "#ffffff"
+					},
+					{
+						"id": "fontSize",
+						"label": "Font size",
+						"type": "slider",
+						"default": 110,
+						"min": 24,
+						"max": 240,
+						"step": 1,
+						"unit": "px"
+					},
+					{
+						"id": "headingFontFamily",
+						"label": "Font",
+						"type": "font",
+						"default": "Inter"
+					},
+					{
+						"id": "headingFontWeight",
+						"label": "Weight",
+						"type": "slider",
+						"default": 800,
+						"min": 100,
+						"max": 900,
+						"step": 100
+					}
+				]
+			},
+			{
+				"label": "Backdrop",
+				"fields": [
+					{
+						"id": "transparentBackground",
+						"label": "Transparent background",
+						"type": "toggle",
+						"default": false
+					},
+					{
+						"id": "bgColor",
+						"label": "Background",
+						"type": "color",
+						"default": "#0a0c14"
+					}
+				]
+			}
+		]
+	}
+}
