@@ -1,7 +1,7 @@
 {
 	"name": "@crazygl/hero-clip-type-stagger",
-	"version": "0.1.0",
-	"description": "Clip Type Stagger — clip path stagger reveal",
+	"version": "0.1.1",
+	"description": "Clip Type Stagger — Each character is clipped from below and rises into place on a stagger — like setting movable type one piece at a time. Plays once on load or loops with a configurable hold. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
 	"type": "module",
 	"main": "./dist/index.js",
 	"module": "./dist/index.js",
@@ -21,7 +21,7 @@
 		"LICENSE"
 	],
 	"dependencies": {
-		"@crazygl/core": "^0.1.0"
+		"@crazygl/core": "^0.1.1"
 	},
 	"peerDependencies": {
 		"react": ">=18",
@@ -36,5 +36,27 @@
 	},
 	"publishConfig": {
 		"access": "public"
+	},
+	"keywords": [
+		"clip",
+		"stagger",
+		"typography",
+		"clip-type-stagger",
+		"crazygl",
+		"hero",
+		"hero-section",
+		"webgl",
+		"react",
+		"animation",
+		"ui",
+		"landing-page",
+		"interactive",
+		"frontend",
+		"component",
+		"canvas",
+		"three"
+	],
+	"bugs": {
+		"url": "https://github.com/crazygl-com/hero-clip-type-stagger/issues"
 	}
 }
